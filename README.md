@@ -1,12 +1,11 @@
 # BCD Arithmetic Circuit Design and Simulation
 
-> Portfolio copy by Ashan Induranga, based on the [source project](https://github.com/sithumi-sanilka/BCD-Arithmetic-Circuit-Design). Source files and history preserve the original project record; this copy does not claim sole authorship.
 
 
 
 ## Overview
 
-This project was developed as part of the Digital Electronics (IE1044) module at the Sri Lanka Institute of Information Technology (SLIIT).
+This project was developed as part of the Digital Electronics module at the Sri Lanka Institute of Information Technology (SLIIT).
 
 The project focuses on designing and simulating a digital arithmetic circuit capable of performing **addition, subtraction, and multiplication** on two Binary-Coded Decimal (BCD) inputs.
 

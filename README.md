@@ -1,3 +1,7 @@
+# BCD Arithmetic Circuit Design and Simulation
+
+> Portfolio copy by Ashan Induranga, based on the [source project](https://github.com/sithumi-sanilka/BCD-Arithmetic-Circuit-Design). Source files and history preserve the original project record; this copy does not claim sole authorship.
+
 
 
 ## Overview
